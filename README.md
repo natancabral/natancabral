@@ -27,6 +27,16 @@ Projects focused on Artificial Intelligence: local models, privacy and zero clou
     <th>Logo</th>
   </tr>
   <tr>
+    <td><strong>paper-vox</strong></td>
+    <td>
+      Translate scientific PDFs with AI, 100% local and offline. Keeps the original layout, fonts and figures. Study edition, Markdown, chapter summaries and audio (MP3). 
+    </td>
+    <td><a href="https://github.com/natancabral/paper-vox">GitHub</a></td>
+    <td>
+      <img src="https://github.com/natancabral/paper-vox/raw/main/assets/logo.png" width="200" alt="paper-vox" />
+    </td>
+  </tr>
+  <tr>
     <td><strong>llamafile-brain</strong></td>
     <td>
       Brain AI. Chat with your own files using a local AI — private, offline, no cloud.
