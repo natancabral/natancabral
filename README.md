@@ -36,6 +36,29 @@ Projects focused on Artificial Intelligence: local models, privacy and zero clou
       <img src="https://github.com/natancabral/paper-vox/raw/main/assets/logo.png" width="200" alt="paper-vox" />
     </td>
   </tr>
+    <tr>
+    <td><strong>ai-for-alexa</strong></td>
+    <td>
+      Talk to your smart home through Alexa using an LLM agent. Connects to Home Assistant with tool calling,
+      confirmation for sensitive actions, multiple providers (Anthropic, OpenAI, Gemini, Ollama and more) with fallback,
+      local voice (wake word, Whisper, Piper), web dashboard and desktop app.
+    </td>
+    <td><a href="https://github.com/natancabral/ai-for-alexa">GitHub</a></td>
+    <td>
+      <img src="https://github.com/natancabral/ai-for-alexa/raw/main/docs/img/logo.svg" width="200" alt="ai-for-alexa" />
+    </td>
+  </tr>
+    <tr>
+    <td><strong>investiment-guide</strong></td>
+    <td>
+      Local investment tracking platform with AI-powered analysis. Educational only, no order execution.
+      Desktop app for macOS, Windows and Linux (.deb / .rpm), with a dashboard and local models via Ollama.
+    </td>
+    <td><a href="https://github.com/natancabral/investiment-guide">GitHub</a></td>
+    <td>
+      <img src="https://github.com/natancabral/investiment-guide/raw/main/desktop/build/icon.png" width="200" alt="investiment-guide" />
+    </td>
+  </tr>
   <tr>
     <td><strong>llamafile-brain</strong></td>
     <td>
